@@ -3,10 +3,11 @@
 A Web-Based Campus Transportation Information and Management Prototype
 
 Institution: Tagore Engineering College
+
 Department: Computer Science and Engineering
+
 Project Team: Team Trinetra Tech
 
----
 
 📌 Project Overview
 
@@ -100,9 +101,9 @@ The application includes student, driver and administrator interfaces, along wit
 
 Team Trinetra Tech
 
+- AkshayaKathiravan K
+- Divya J 
 - Kiruthika E
-- Akshaya Kathiravan
-- Divya J
 
 📌 Project Status
 
